@@ -405,6 +405,29 @@ def build_pptx(path):
         notes = slide.notes_slide.notes_text_frame
         notes.text = s["note"]
     prs.save(str(path))
+    patch_app_xml(path)
+
+
+def patch_app_xml(path):
+    """清理 app.xml 残留模板元数据（审查 M2：Application/PresentationFormat/Slides 与实物矛盾）。"""
+    import zipfile
+    import shutil
+    tmp = Path(str(path) + ".tmp")
+    with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.namelist():
+            if item == "docProps/app.xml":
+                n_slides = len(C.SLIDES)
+                app_xml = (
+                    '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+                    '<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"'
+                    ' xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">'
+                    f"<Application>python-pptx</Application><Slides>{n_slides}</Slides>"
+                    "<Company></Company></Properties>"
+                )
+                zout.writestr(item, app_xml)
+            else:
+                zout.writestr(item, zin.read(item))
+    shutil.move(str(tmp), str(path))
 
 # ---------------------------------------------------------------- PDF emitter
 FONTS = {}
