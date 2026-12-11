@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338.67mm" height="190.5mm" viewBox="0 0 338.67 190.5" font-family="Noto Sans SC">
+<rect x="0" y="0" width="338.67" height="190.5" fill="#FFFFFF"/>
+<rect x="0" y="0" width="338.67" height="4.5" fill="#1F2A44"/>
+<text x="14.0" y="12" font-size="10" font-weight="500" fill="#E4572E">部署架构总览 · 架构示意图（源文件）</text>
+<rect x="12" y="26" width="52" height="22" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="38.0" y="30.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">用户端</text>
+<text x="38.0" y="37.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">管理驾驶舱</text>
+<text x="38.0" y="42.95" font-size="9.5" fill="#2B2B2B" text-anchor="middle">工作台 / 小程序</text>
+<rect x="78" y="26" width="58" height="22" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="107.0" y="30.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">Nginx</text>
+<text x="107.0" y="37.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">统一入口 · HTTPS</text>
+<text x="107.0" y="42.95" font-size="9.5" fill="#2B2B2B" text-anchor="middle">静态资源托管</text>
+<rect x="150" y="26" width="62" height="22" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="181.0" y="30.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">FastAPI 应用</text>
+<text x="181.0" y="37.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">业务 API 服务</text>
+<text x="181.0" y="42.95" font-size="9.5" fill="#2B2B2B" text-anchor="middle">AI 服务网关</text>
+<rect x="226" y="30" width="48" height="14" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="250.0" y="34.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">PostgreSQL 16</text>
+<text x="250.0" y="41.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">pgvector</text>
+<rect x="226" y="50" width="48" height="14" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="250.0" y="54.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">Redis</text>
+<text x="250.0" y="61.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">缓存与队列</text>
+<rect x="286" y="30" width="42" height="14" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="307.0" y="34.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">对象存储</text>
+<text x="307.0" y="41.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">文件 · 备份归档</text>
+<rect x="150" y="66" width="62" height="18" rx="1.5" fill="#E3E5EA" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="181.0" y="70.78" font-size="11" font-weight="700" fill="#1F2A44" text-anchor="middle">客户自有云账号</text>
+<text x="181.0" y="77.75" font-size="9.5" fill="#2B2B2B" text-anchor="middle">数据主权归客户</text>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="64" y1="37" x2="78" y2="37" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="136" y1="37" x2="150" y2="37" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="212" y1="34" x2="226" y2="37" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="212" y1="40" x2="226" y2="57" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="274" y1="37" x2="286" y2="37" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto"><path d="M0,0 L4,2 L0,4 z" fill="#1F2A44"/></marker></defs>
+<line x1="181" y1="48" x2="181" y2="66" stroke="#1F2A44" stroke-width="0.6" marker-end="url(#ar)"/>
+<rect x="78" y="96" width="250" height="12" rx="1.5" fill="#FAF0EC"/>
+<text x="203.0" y="101.58" font-size="11" font-weight="700" fill="#E4572E" text-anchor="middle">全部组件部署在客户自有云账号内 · 数据主权归客户 · 平台侧不落盘业务数据</text>
+</svg>
