@@ -36,9 +36,12 @@
 
 ## How to run and test
 
-Environment used for the verification record: Windows (bash), Python 3.13.14, venv packages: `python-pptx 1.0.2`, `reportlab 5.1.3`, `pymupdf 2.2`, `Pillow 13.0.0`, `fonttools 4.69.1`.
+Environment used for the verification record: Windows (bash), Python 3.13.14; dependencies pinned in `requirements.txt`: `python-pptx 1.0.2`, `reportlab 5.1.3`, `pymupdf 2.2`, `Pillow 13.0.0`, `fonttools 4.69.1`. Running the AC checker needs only python-pptx and pymupdf; reportlab is required for the rebuild path.
 
 ```bash
+# 0) 依赖安装（版本与验证环境一致；AC 校验本身只需 python-pptx 与 pymupdf）
+python -m pip install -r requirements.txt
+
 # 1) AC 校验（72 项：页数与备注覆盖 / 生命周期四阶段 / 脱敏扫描 / 目录页码寄存器比对 / 元数据 / PDF 规格）
 python tools/check_deck.py        # 末行: TOTAL 72 checks, 0 FAIL；exit 0
 
