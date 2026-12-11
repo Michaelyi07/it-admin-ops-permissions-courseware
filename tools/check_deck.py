@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""check_deck.py — #3204 培训课件 AC 校验器（fail-closed）。
+"""check_deck.py — 培训课件 AC 校验器（fail-closed）。
 
 AC1：25–30 页且每页讲师备注非空（查 PPTX notes_slide）
 AC2：账号生命周期章覆盖 开通 / 调岗改角色 / 停用 / 交接 四阶段（连续页）

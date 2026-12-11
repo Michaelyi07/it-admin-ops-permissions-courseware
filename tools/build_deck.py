@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""build_deck.py — #3204 IT 管理员培训课件 全量构建：PPTX（含每页备注）+ PDF 导出 + architecture.svg 源文件。
+"""build_deck.py — IT 管理员培训课件 全量构建：PPTX（含每页备注）+ PDF 导出 + architecture.svg 源文件。
 
 单一内容正源 content_3204.py → 两个发射器（python-pptx / reportlab），页码寄存器驱动 TOC。
 画布 16:9（338.67×190.5mm = 960×540pt）。
